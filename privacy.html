@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>올인원 개인정보처리방침</title>
+<style>
+  body { margin: 0; font-family: -apple-system, "Segoe UI", "Malgun Gothic", sans-serif; background: #0f1115; color: #e8eaed; line-height: 1.7; }
+  main { max-width: 720px; margin: 0 auto; padding: 48px 24px; }
+  h1 { font-size: 28px; margin: 0 0 4px; }
+  .sub { color: #9aa0a6; margin: 0 0 32px; }
+  h2 { font-size: 18px; margin: 32px 0 8px; color: #4da8ff; }
+  ul { padding-left: 20px; }
+  table { border-collapse: collapse; width: 100%; font-size: 15px; }
+  th, td { border: 1px solid #2a2e36; padding: 8px 10px; text-align: left; vertical-align: top; }
+  th { background: #1a1d23; }
+  a { color: #4da8ff; }
+</style>
+</head>
+<body>
+<main>
+  <h1>올인원 개인정보처리방침</h1>
+  <p class="sub">시행일: 2026년 12월 2일 · <a href="index.html">올인원 소개로 돌아가기</a></p>
+
+  <h2>1. 한 줄 요약</h2>
+  <p>올인원은 <b>운영하는 서버가 없고</b>, 사용자의 개인정보를 개발자에게 보내거나 모으지 않습니다.
+    모든 정보는 사용자의 기기와, 사용자가 직접 연결한 <b>본인 구글 드라이브</b>에만 저장됩니다.</p>
+
+  <h2>2. 기기에 저장하는 정보</h2>
+  <ul>
+    <li>설정: 지역, 학교, 학년·반, 생년월일, 화면 모드, 포인트 색, 교시 시간</li>
+    <li>D-day, 버스·지하철 즐겨찾기, 메모(글 · 표 · 사진)</li>
+    <li>잠근 메모는 사용자가 정한 비밀번호로 암호화해서 저장합니다. 비밀번호 자체는 저장하지 않습니다.</li>
+  </ul>
+  <p>이 정보는 앱 안에만 있고, 앱을 지우면 함께 지워집니다.</p>
+
+  <h2>3. 구글 드라이브 연동 (선택)</h2>
+  <ul>
+    <li>사용자가 "PC와 연동"(PC에서는 "휴대폰과 연동")을 직접 눌렀을 때만 구글 계정을 연결합니다.</li>
+    <li>사용 권한은 <code>https://www.googleapis.com/auth/drive.file</code> 하나이며, <b>올인원이 만든 파일만</b> 읽고 쓸 수 있습니다. 드라이브의 다른 파일은 볼 수 없습니다.</li>
+    <li>2번의 정보를 사용자 본인 드라이브의 "올인원 동기화" 폴더에 저장해 사용자의 휴대폰과 PC를 맞추는 데만 사용합니다. 잠근 메모는 암호화된 상태 그대로 올라갑니다.</li>
+    <li>구글 계정 이메일은 연동 화면에 "연결된 계정"을 보여 주는 데만 사용합니다.</li>
+    <li>구글 사용자 데이터를 개발자나 제3자에게 보내거나, 광고 · 판매 · 인공지능 학습에 사용하지 않습니다.</li>
+    <li>올인원의 구글 API 사용은 <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API 서비스 사용자 데이터 정책</a>(제한적 사용 요건 포함)을 따릅니다.</li>
+  </ul>
+
+  <h2>4. 정보를 보여 주려고 접속하는 공개 서비스</h2>
+  <p>아래 서비스에는 화면에 정보를 띄우는 데 필요한 최소한의 값만 보내며, 이름 · 이메일 같은 개인 식별 정보는 보내지 않습니다.</p>
+  <table>
+    <tr><th>서비스</th><th>보내는 값</th><th>용도</th></tr>
+    <tr><td>나이스 교육정보 개방 포털</td><td>학교 코드, 학년·반, 날짜</td><td>급식 · 시간표 · 학사일정</td></tr>
+    <tr><td>공공데이터포털 (국토교통부 등)</td><td>도시, 정류장·노선 번호</td><td>버스 · 지하철 도착 정보</td></tr>
+    <tr><td>Open-Meteo</td><td>고른 지역의 좌표</td><td>날씨 · 공기질</td></tr>
+    <tr><td>OpenStreetMap Nominatim</td><td>검색한 지역 이름</td><td>지역 찾기</td></tr>
+    <tr><td>Nager.Date</td><td>연도</td><td>공휴일</td></tr>
+    <tr><td>Free Horoscope API, MyMemory 번역</td><td>별자리 이름, 운세 문장</td><td>별자리 운세와 한국어 번역</td></tr>
+  </table>
+  <p>위치는 사용자가 직접 고른 지역만 쓰며, 기기의 위치 정보(GPS)는 사용하지 않습니다.</p>
+
+  <h2>5. 기기 권한</h2>
+  <ul>
+    <li>캘린더: 학사일정을 휴대폰 캘린더에 넣을 때 (사용자가 허락한 경우만)</li>
+    <li>알림 · 정확한 알람: D-day 등 알림</li>
+    <li>NFC: 교통카드 잔액을 기기 안에서 읽기 (밖으로 보내지 않음)</li>
+    <li>생체 인식: 잠근 메모를 지문으로 열기 (지문 정보는 기기 밖으로 나가지 않음)</li>
+  </ul>
+
+  <h2>6. 정보 지우기 · 권한 되돌리기</h2>
+  <ul>
+    <li>앱 안의 정보: 앱을 지우면 모두 지워집니다.</li>
+    <li>드라이브의 정보: 내 구글 드라이브에서 "올인원 동기화" 폴더를 지우면 됩니다.</li>
+    <li>구글 연결 해제: 앱의 "연동 끊기", 또는 <a href="https://myaccount.google.com/permissions">구글 계정 → 타사 앱 및 서비스</a>에서 올인원의 액세스를 삭제합니다.</li>
+  </ul>
+
+  <h2>7. 바뀌는 경우</h2>
+  <p>이 방침이 바뀌면 이 페이지에 새 시행일과 함께 올립니다.</p>
+</main>
+</body>
+</html>
